@@ -5,8 +5,6 @@ name: Build & Release
 # the tag is created on the commit that was built).
 # Day-to-day checks run locally with ./scripts/check.sh (saves Actions minutes).
 on:
-  push:
-    tags: ["v*"]
   workflow_dispatch:
     inputs:
       release:
